@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+_build/
+_test/
+_wave_test/
+_ref/
+输出/
+分享用压缩包/
+tools/ffmpeg.exe
+*.log
